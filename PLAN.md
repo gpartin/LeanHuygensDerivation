@@ -1,0 +1,53 @@
+# Huygens derivation gates
+
+## Authority and prior results
+
+- Canonical V3.7/v40.5 action: C19Core at
+  `0604380407f4bf6806e378802ae226bcc0826383`. The native site state is
+  complex Ψ and χ; C19 bonds have six face and twelve edge directions.
+- `LeanDirac.C19Lattice`, `c19Bond`, `c19Weight`, and
+  `LeanGauge.advance` are the exact geometry and centered update to reuse.
+- Maxwell owner result at workspace pin
+  `9bd9bd764eb1b6edd9339b5c1c73b6f474fdb491` establishes a prepared
+  single-wave massless family and measured continuum Maxwell fields. Its
+  `LeanEinstein.Wave.radiation` theorem does not cover arbitrary localized
+  superpositions or a sharp spherical wavefront.
+- Young and DarkMatter have finite-propagation and retarded-response results
+  on selected histories. Those are reuse candidates, not proof of a Huygens
+  limit. Compare their exact hypotheses before importing them.
+- Workspace discovery `c19.py before` failed on an unrelated missing
+  `LeanHiggsSelfCouplingDerivation` checkout. This is a coverage gap; no
+  novelty claim follows from the failed scan.
+
+## Required handoffs
+
+1. **Native locality:** formalize the scalar C19 link stencil as a readout of
+   the canonical bond geometry and prove a one-step neighborhood dependence.
+   The scalar recurrence is labeled as a candidate massless tangent until a
+   compiled action-to-tangent bridge is supplied.
+2. **Action bridge:** derive the relevant massless tangent from the full
+   reciprocal Ψ–χ centered update. Identify precisely which occupied or
+   vacuum background supports it. No free wave equation may be inserted as an
+   independent governing law.
+3. **Localized kernel:** construct its three-dimensional retarded impulse
+   response and prove finite propagation. Test and document the interior
+   lattice tail; sharp Huygens behavior is not assumed at finite spacing.
+4. **Fixed-scale refinement:** hold source size, observer distance, wavelength
+   band and physical time fixed. Prove convergence of the retarded kernel and
+   its wave-built readout to the three-dimensional continuum wave solution.
+5. **Sharp continuum front:** use the derived limit to prove the Kirchhoff
+   spherical-mean formula or an equivalent support theorem for compact data.
+   Existing general wave-equation formalizations may supply mathematics only
+   after the C19 convergence bridge is proved.
+6. **Maxwell transfer and red team:** apply the result to the matching
+   transverse Maxwell packet sector. Check polarization, zero modes,
+   anisotropy, time alignment, and whether nonlinear superposition prevents a
+   statement about full live v40.5 histories. Run the guarded owner verifier.
+
+## Claim boundary
+
+The target is a sharp **continuum** propagation theorem for a derived
+massless sector, plus an explicit native error or tail statement. Exact sharp
+Huygens propagation on the finite lattice, arbitrary nonlinear light packets,
+physical photons, and observations are outside the claim unless separately
+proved. A finite-speed bound alone does not close the project.
