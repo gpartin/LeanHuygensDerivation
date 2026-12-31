@@ -24,6 +24,10 @@ zero-signal theorem for initial perturbations whose support misses the cone.
 Finite propagation allows a tail inside the cone and therefore does not by
 itself establish Huygens' principle.
 
+`ImpulseKernel.lean` gives the tangent a precise retarded point-pulse kernel
+and proves it vanishes outside the same cone. Its interior amplitude and
+fixed-physical-scale limit remain to be derived.
+
 See [PLAN.md](PLAN.md) for the gates and claim boundaries. This project pins
 C19Core by full commit and uses C19Workspace's guarded Lean 4.37.0 build.
 

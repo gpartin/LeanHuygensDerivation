@@ -64,8 +64,10 @@ proved. A finite-speed bound alone does not close the project.
   occupied-background and localized-wave implications remain open.
 - Gate 3 has a verified finite-propagation handoff:
   `FinitePropagation.lean` proves a past-cone agreement theorem and a
-  zero-signal theorem for the action-derived transverse tangent. The
-  retarded impulse kernel and its interior lattice tail are still open.
+  zero-signal theorem for the action-derived transverse tangent.
+  `ImpulseKernel.lean` defines its retarded point response and proves
+  graph-cone support. Its interior lattice tail and quantitative limit
+  are still open.
   Young's full-action finite-box result is an independent comparison.
 - Gates 4–6 are open. A sharp continuum front requires a kernel convergence
   theorem and a matching wave-built readout.

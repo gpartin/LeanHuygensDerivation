@@ -25,6 +25,7 @@ run_cmd do
 #check Huygens.vacuum_transverse_native_step_derivative
 #check Huygens.tangent_history_local
 #check Huygens.tangent_no_signal_outside_cone
+#check Huygens.impulseKernel_outside_cone
 #print axioms Huygens.linkStencil_eq_of_local_agreement
 #print axioms Huygens.linkStencil_zero_of_local_zero
 #print axioms Huygens.linkStencil_eq_bond_sum
@@ -34,3 +35,4 @@ run_cmd do
 #print axioms Huygens.vacuum_transverse_native_step_derivative
 #print axioms Huygens.tangent_history_local
 #print axioms Huygens.tangent_no_signal_outside_cone
+#print axioms Huygens.impulseKernel_outside_cone
