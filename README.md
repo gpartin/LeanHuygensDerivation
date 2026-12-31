@@ -33,6 +33,19 @@ order ε² from the exact C19 face and edge weights. This is one consistency
 ingredient for a continuum limit; it does not bound the full time evolution
 or show the impulse kernel converges to a sharp spherical front.
 
+`FiniteTail.lean` proves that a native point pulse has a nonzero response at
+its launch site two updates later: 674/361 at the prepared tick on the
+infinite C19 lattice. Thus finite propagation alone cannot establish a
+sharp front at finite spacing. This does not rule out a sharp continuum
+limit, whose source and time normalization still need proof.
+
+`OccupiedReference.lean` constructs an exact homogeneous V3.7 history with
+both Ψ and χ live (densities 1 and 360). It derives the transverse χ force
+variation at its zero layer from the full action. The local term matches the
+history's transverse clock rate; the spatial coefficient is 362/361. This
+is a first step toward an occupied rotating-frame packet, not a proof that
+a localized perturbation remains decoupled, massless, or sharply propagating.
+
 See [PLAN.md](PLAN.md) for the gates and claim boundaries. This project pins
 C19Core by full commit and uses C19Workspace's guarded Lean 4.37.0 build.
 

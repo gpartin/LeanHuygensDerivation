@@ -27,6 +27,12 @@ run_cmd do
 #check Huygens.tangent_no_signal_outside_cone
 #check Huygens.impulseKernel_outside_cone
 #check Huygens.fixed_scale_spatial_symbol
+#check Huygens.infinite_impulse_second_center
+#check Huygens.occupied_reference_exact
+#check Huygens.occupied_reference_densities
+#check Huygens.occupied_transverse_force
+#check Huygens.occupied_reference_transverse_force
+#check Huygens.occupied_reference_clock_match
 #print axioms Huygens.linkStencil_eq_of_local_agreement
 #print axioms Huygens.linkStencil_zero_of_local_zero
 #print axioms Huygens.linkStencil_eq_bond_sum
@@ -38,3 +44,9 @@ run_cmd do
 #print axioms Huygens.tangent_no_signal_outside_cone
 #print axioms Huygens.impulseKernel_outside_cone
 #print axioms Huygens.fixed_scale_spatial_symbol
+#print axioms Huygens.infinite_impulse_second_center
+#print axioms Huygens.occupied_reference_exact
+#print axioms Huygens.occupied_reference_densities
+#print axioms Huygens.occupied_transverse_force
+#print axioms Huygens.occupied_reference_transverse_force
+#print axioms Huygens.occupied_reference_clock_match

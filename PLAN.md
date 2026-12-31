@@ -16,8 +16,16 @@
   on selected histories. Those are reuse candidates, not proof of a Huygens
   limit. Compare their exact hypotheses before importing them.
 - Workspace discovery `c19.py before` failed on an unrelated missing
-  `LeanHiggsSelfCouplingDerivation` checkout. This is a coverage gap; no
-  novelty claim follows from the failed scan.
+  `LeanHiggsSelfCouplingDerivation` checkout previously and now on missing
+  `C19DeterministicRuntime`. These are coverage gaps; no novelty claim follows
+  from either failed scan. The closest pinned C19Core declarations were read
+  directly and their applications compiled in this consumer.
+- `C19Core.CoarseGraining.polarized_history_exact` and
+  `polarized_native_step_derivative` at Core
+  `0604380407f4bf6806e378802ae226bcc0826383` provide the occupied exact
+  history and the full polarized first variation. `LeanHuygensDerivation`
+  specializes those declarations without changing the action. The remaining
+  implication is localized occupied evolution in the co-rotating clock frame.
 - Young's `Causality.causal_box` proves exact finite-box dependence of the
   full native action history. Reuse its statement or method with the exact
   registered assumptions; it is not a sharp Huygens support theorem.
@@ -66,8 +74,9 @@ proved. A finite-speed bound alone does not close the project.
   `FinitePropagation.lean` proves a past-cone agreement theorem and a
   zero-signal theorem for the action-derived transverse tangent.
   `ImpulseKernel.lean` defines its retarded point response and proves
-  graph-cone support. Its interior lattice tail and quantitative limit
-  are still open.
+  graph-cone support. `FiniteTail.lean` proves the finite-spacing interior
+  response at the launch site is 674/361 after two updates on the infinite
+  C19 lattice. Quantitative fixed-scale kernel convergence is still open.
   Young's full-action finite-box result is an independent comparison.
 - Gate 4 has a verified spatial consistency ingredient:
   `ContinuumSymbol.lean` rescales C19Core's exact Fourier symbol and bounds
@@ -76,3 +85,9 @@ proved. A finite-speed bound alone does not close the project.
   wave-built readout remain open.
 - Gates 5–6 are open. A sharp continuum front requires the full kernel
   convergence theorem and a matching wave-built readout.
+- `OccupiedReference.lean` supplies an exact homogeneous occupied solution
+  with Ψ density 1 and χ density 360. Its zero-layer transverse χ variation
+  has onsite coefficient equal to that history's transverse clock rate and
+  spatial coefficient 362/361. This is not yet a rotating-frame evolution or
+  a localized solution; full Ψ/χ coupling, time stability, and the measured
+  kernel limit remain open.
