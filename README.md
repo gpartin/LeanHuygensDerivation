@@ -18,6 +18,12 @@ fixed by the action. This is a vacuum diagnostic. It does not establish a
 localized packet on an occupied background, finite-spacing sharp fronts, or
 the continuum support theorem.
 
+The third module proves a finite domain of dependence for that tangent: data
+outside a site's past C19 neighbor cone cannot affect it. This includes a
+zero-signal theorem for initial perturbations whose support misses the cone.
+Finite propagation allows a tail inside the cone and therefore does not by
+itself establish Huygens' principle.
+
 See [PLAN.md](PLAN.md) for the gates and claim boundaries. This project pins
 C19Core by full commit and uses C19Workspace's guarded Lean 4.37.0 build.
 

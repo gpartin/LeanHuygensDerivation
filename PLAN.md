@@ -62,5 +62,10 @@ proved. A finite-speed bound alone does not close the project.
   exact derivative of the complete reciprocal update to obtain a massless
   transverse χ tangent and its action-fixed `-2` link coefficient. The
   occupied-background and localized-wave implications remain open.
-- Gates 3–6 are open. The finite-box result in Young is a reuse candidate for
-  Gate 3, but a sharp continuum front requires an additional kernel limit.
+- Gate 3 has a verified finite-propagation handoff:
+  `FinitePropagation.lean` proves a past-cone agreement theorem and a
+  zero-signal theorem for the action-derived transverse tangent. The
+  retarded impulse kernel and its interior lattice tail are still open.
+  Young's full-action finite-box result is an independent comparison.
+- Gates 4–6 are open. A sharp continuum front requires a kernel convergence
+  theorem and a matching wave-built readout.

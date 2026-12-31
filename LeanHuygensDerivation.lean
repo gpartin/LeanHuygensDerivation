@@ -2,3 +2,4 @@ module
 
 public import LeanHuygensDerivation.Locality
 public import LeanHuygensDerivation.VacuumTangent
+public import LeanHuygensDerivation.FinitePropagation
