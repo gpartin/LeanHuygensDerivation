@@ -19,6 +19,14 @@ run_cmd do
 #check Huygens.linkStencil_eq_of_local_agreement
 #check Huygens.linkStencil_zero_of_local_zero
 #check Huygens.linkStencil_eq_bond_sum
+#check Huygens.vacuum_chi_tangent
+#check Huygens.vacuum_chi_tangent_eq_link
+#check Huygens.vacuum_transverse_chi_tangent
+#check Huygens.vacuum_transverse_native_step_derivative
 #print axioms Huygens.linkStencil_eq_of_local_agreement
 #print axioms Huygens.linkStencil_zero_of_local_zero
 #print axioms Huygens.linkStencil_eq_bond_sum
+#print axioms Huygens.vacuum_chi_tangent
+#print axioms Huygens.vacuum_chi_tangent_eq_link
+#print axioms Huygens.vacuum_transverse_chi_tangent
+#print axioms Huygens.vacuum_transverse_native_step_derivative

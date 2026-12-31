@@ -1,3 +1,4 @@
 module
 
 public import LeanHuygensDerivation.Locality
+public import LeanHuygensDerivation.VacuumTangent

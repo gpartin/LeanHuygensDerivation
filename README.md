@@ -11,6 +11,13 @@ sharp continuum result. The complete nonlinear update, the prepared Maxwell
 single-wave family, a localized packet limit, and a wave-built readout must be
 connected before claiming action-derived Huygens propagation.
 
+The second module applies C19Core's exact first-variation theorem to the
+complete centered update on the uniform, empty-matter χ reference layer. The
+transverse χ tangent has the massless C19 spring stencil with coefficient
+fixed by the action. This is a vacuum diagnostic. It does not establish a
+localized packet on an occupied background, finite-spacing sharp fronts, or
+the continuum support theorem.
+
 See [PLAN.md](PLAN.md) for the gates and claim boundaries. This project pins
 C19Core by full commit and uses C19Workspace's guarded Lean 4.37.0 build.
 

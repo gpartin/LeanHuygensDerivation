@@ -18,6 +18,9 @@
 - Workspace discovery `c19.py before` failed on an unrelated missing
   `LeanHiggsSelfCouplingDerivation` checkout. This is a coverage gap; no
   novelty claim follows from the failed scan.
+- Young's `Causality.causal_box` proves exact finite-box dependence of the
+  full native action history. Reuse its statement or method with the exact
+  registered assumptions; it is not a sharp Huygens support theorem.
 
 ## Required handoffs
 
@@ -51,3 +54,13 @@ massless sector, plus an explicit native error or tail statement. Exact sharp
 Huygens propagation on the finite lattice, arbitrary nonlinear light packets,
 physical photons, and observations are outside the claim unless separately
 proved. A finite-speed bound alone does not close the project.
+
+## Current status
+
+- Gate 1 passes: `Locality.lean` proves the scalar C19 bond stencil is local.
+- Gate 2 has a verified vacuum control: `VacuumTangent.lean` uses C19Core's
+  exact derivative of the complete reciprocal update to obtain a massless
+  transverse χ tangent and its action-fixed `-2` link coefficient. The
+  occupied-background and localized-wave implications remain open.
+- Gates 3–6 are open. The finite-box result in Young is a reuse candidate for
+  Gate 3, but a sharp continuum front requires an additional kernel limit.
