@@ -4,3 +4,4 @@ public import LeanHuygensDerivation.Locality
 public import LeanHuygensDerivation.VacuumTangent
 public import LeanHuygensDerivation.FinitePropagation
 public import LeanHuygensDerivation.ImpulseKernel
+public import LeanHuygensDerivation.ContinuumSymbol

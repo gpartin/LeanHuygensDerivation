@@ -26,6 +26,7 @@ run_cmd do
 #check Huygens.tangent_history_local
 #check Huygens.tangent_no_signal_outside_cone
 #check Huygens.impulseKernel_outside_cone
+#check Huygens.fixed_scale_spatial_symbol
 #print axioms Huygens.linkStencil_eq_of_local_agreement
 #print axioms Huygens.linkStencil_zero_of_local_zero
 #print axioms Huygens.linkStencil_eq_bond_sum
@@ -36,3 +37,4 @@ run_cmd do
 #print axioms Huygens.tangent_history_local
 #print axioms Huygens.tangent_no_signal_outside_cone
 #print axioms Huygens.impulseKernel_outside_cone
+#print axioms Huygens.fixed_scale_spatial_symbol

@@ -69,5 +69,10 @@ proved. A finite-speed bound alone does not close the project.
   graph-cone support. Its interior lattice tail and quantitative limit
   are still open.
   Young's full-action finite-box result is an independent comparison.
-- Gates 4–6 are open. A sharp continuum front requires a kernel convergence
-  theorem and a matching wave-built readout.
+- Gate 4 has a verified spatial consistency ingredient:
+  `ContinuumSymbol.lean` rescales C19Core's exact Fourier symbol and bounds
+  its difference from the isotropic quadratic symbol at fixed momentum by
+  `40 ε² radius⁴`. Temporal stability, kernel convergence and a fixed-scale
+  wave-built readout remain open.
+- Gates 5–6 are open. A sharp continuum front requires the full kernel
+  convergence theorem and a matching wave-built readout.

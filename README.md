@@ -28,6 +28,11 @@ itself establish Huygens' principle.
 and proves it vanishes outside the same cone. Its interior amplitude and
 fixed-physical-scale limit remain to be derived.
 
+`ContinuumSymbol.lean` proves a fixed-momentum spatial symbol error bound of
+order ε² from the exact C19 face and edge weights. This is one consistency
+ingredient for a continuum limit; it does not bound the full time evolution
+or show the impulse kernel converges to a sharp spherical front.
+
 See [PLAN.md](PLAN.md) for the gates and claim boundaries. This project pins
 C19Core by full commit and uses C19Workspace's guarded Lean 4.37.0 build.
 
