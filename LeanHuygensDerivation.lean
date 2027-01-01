@@ -7,3 +7,6 @@ public import LeanHuygensDerivation.ImpulseKernel
 public import LeanHuygensDerivation.ContinuumSymbol
 public import LeanHuygensDerivation.FiniteTail
 public import LeanHuygensDerivation.OccupiedReference
+public import LeanHuygensDerivation.OccupiedTangent
+public import LeanHuygensDerivation.OccupiedMassless
+public import LeanHuygensDerivation.OccupiedKernel

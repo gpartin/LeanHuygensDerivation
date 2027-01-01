@@ -46,6 +46,31 @@ history's transverse clock rate; the spatial coefficient is 362/361. This
 is a first step toward an occupied rotating-frame packet, not a proof that
 a localized perturbation remains decoupled, massless, or sharply propagating.
 
+`OccupiedTangent.lean` now checks the full centered update on every layer of
+that rotating history. An arbitrary transverse χ disturbance closes to
+first order; its first-order force does not enter Ψ or longitudinal χ. The
+density-1 state has a nonzero onsite term, so matching the reference clock
+does **not** make that disturbance massless.
+
+`OccupiedMassless.lean` solves the action's onsite cancellation condition at
+χ density 360: Ψ density is `-calibrationWell 360 = 3/19^8 > 0`. The resulting
+prepared homogeneous state is an exact solution of the complete V3.7 update.
+Its arbitrary transverse first variation has no onsite mass term, retains
+the action-fixed spatial coupling `1 + (3/19^8)/361`, and causes no
+first-order Ψ or longitudinal χ response. This proves a linearized massless
+branch on an occupied state. It does **not** show that the dynamics select
+this specially prepared population or sustain a finite-amplitude localized
+wave on it. A separate theorem keeps the exact reference valid for any
+native tick satisfying the centered-clock stability condition; this is a
+time-refinement family, not a fixed-scale wave-convergence result.
+
+`OccupiedKernel.lean` identifies this linearized rule with the earlier C19
+tangent after an exact algebraic tick rescaling. It transfers the graph-cone
+support theorem and proves a scaled fixed-momentum spatial-symbol bound.
+This rescaling is a statement about the tangent recurrence; a physical clock
+and ruler, time stability through refinement, convergence of localized
+impulses, and the sharp continuum Huygens theorem remain open.
+
 See [PLAN.md](PLAN.md) for the gates and claim boundaries. This project pins
 C19Core by full commit and uses C19Workspace's guarded Lean 4.37.0 build.
 

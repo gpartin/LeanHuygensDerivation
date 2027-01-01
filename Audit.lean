@@ -33,6 +33,19 @@ run_cmd do
 #check Huygens.occupied_transverse_force
 #check Huygens.occupied_reference_transverse_force
 #check Huygens.occupied_reference_clock_match
+#check Huygens.occupied_reference_components
+#check Huygens.occupied_transverse_other_forces
+#check Huygens.occupied_transverse_force_all_layers
+#check Huygens.occupied_transverse_native_step_derivative
+#check Huygens.occupied_other_native_step_derivatives
+#check Huygens.massless_occupied_reference_exact
+#check Huygens.massless_occupied_transverse_force
+#check Huygens.massless_occupied_native_step_derivative
+#check Huygens.massless_occupied_other_step_derivatives
+#check Huygens.occupied_tangent_retimed
+#check Huygens.occupied_kernel_outside_cone
+#check Huygens.occupied_fixed_scale_symbol
+#check Huygens.massless_occupied_reference_at_exact
 #print axioms Huygens.linkStencil_eq_of_local_agreement
 #print axioms Huygens.linkStencil_zero_of_local_zero
 #print axioms Huygens.linkStencil_eq_bond_sum
@@ -50,3 +63,16 @@ run_cmd do
 #print axioms Huygens.occupied_transverse_force
 #print axioms Huygens.occupied_reference_transverse_force
 #print axioms Huygens.occupied_reference_clock_match
+#print axioms Huygens.occupied_reference_components
+#print axioms Huygens.occupied_transverse_other_forces
+#print axioms Huygens.occupied_transverse_force_all_layers
+#print axioms Huygens.occupied_transverse_native_step_derivative
+#print axioms Huygens.occupied_other_native_step_derivatives
+#print axioms Huygens.massless_occupied_reference_exact
+#print axioms Huygens.massless_occupied_transverse_force
+#print axioms Huygens.massless_occupied_native_step_derivative
+#print axioms Huygens.massless_occupied_other_step_derivatives
+#print axioms Huygens.occupied_tangent_retimed
+#print axioms Huygens.occupied_kernel_outside_cone
+#print axioms Huygens.occupied_fixed_scale_symbol
+#print axioms Huygens.massless_occupied_reference_at_exact

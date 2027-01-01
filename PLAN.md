@@ -26,6 +26,11 @@
   history and the full polarized first variation. `LeanHuygensDerivation`
   specializes those declarations without changing the action. The remaining
   implication is localized occupied evolution in the co-rotating clock frame.
+  Next, apply `polarized_native_step_derivative` to an arbitrary localized
+  transverse χ disturbance on every layer of the exact occupied history;
+  prove the Ψ and longitudinal χ variations vanish and the transverse
+  variation closes. This is a tangent statement, not nonlinear packet
+  existence or a sharp continuum support result.
 - Young's `Causality.causal_box` proves exact finite-box dependence of the
   full native action history. Reuse its statement or method with the exact
   registered assumptions; it is not a sharp Huygens support theorem.
@@ -91,3 +96,30 @@ proved. A finite-speed bound alone does not close the project.
   spatial coefficient 362/361. This is not yet a rotating-frame evolution or
   a localized solution; full Ψ/χ coupling, time stability, and the measured
   kernel limit remain open.
+- `OccupiedTangent.lean` now specializes the full first variation at every
+  layer and proves that an arbitrary transverse spatial profile has zero
+  first-order force in the Ψ and longitudinal χ channels. Its own centered
+  update closes. Red-team finding: the occupied density-1 reference has a
+  nonzero onsite multiplier, so a clock-rate match alone does not make it a
+  massless wave. Next test the action-derived cancellation condition
+  `p = -calibrationWell 360` on a prepared occupied state, with the physical
+  selection of that state explicitly open. Workspace discovery remains
+  blocked on the unrelated absent `C19DeterministicRuntime` checkout; the
+  pinned Core 0604380 declarations and compiled consumer applications are
+  the current direct evidence.
+- `OccupiedMassless.lean` derives the prepared cancellation population
+  `p = -calibrationWell 360 = 3/19^8 > 0`. The homogeneous Ψ/χ history is an
+  exact solution of the same action. For arbitrary transverse spatial
+  disturbances on every layer, the complete update has a closed massless
+  first variation, with zero first-order force in the other two channels.
+  This is a specially selected background, not dynamically selected by the
+  action. No finite-amplitude localized solution is proved.
+- `OccupiedKernel.lean` proves that this occupied massless tangent equals the
+  earlier tangent after the action-fixed tick rescaling, and transfers its
+  graph-cone support theorem. Its fixed-momentum spatial error inherits the
+  factor `1+p/361`. This is not a fixed-physical-scale kernel convergence
+  theorem. `massless_occupied_reference_at_exact` now supplies an exact
+  history for arbitrary native ticks within the centered-clock stability
+  condition; wave-built clocks and rulers, uniform stability through time
+  and spatial refinement, and a source normalization are next. Only after those
+  handoffs may a sharp continuum shell theorem be claimed.
