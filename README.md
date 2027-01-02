@@ -75,3 +75,5 @@ See [PLAN.md](PLAN.md) for the gates and claim boundaries. This project pins
 C19Core by full commit and uses C19Workspace's guarded Lean 4.37.0 build.
 
 G. D. Partin directed the project; AI assistants wrote the Lean code.
+
+[Support independent mathematical research](https://emergentphysicslab.com/sponsor)
